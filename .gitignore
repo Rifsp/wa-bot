@@ -1,0 +1,7 @@
+core
+.wwebjs_auth/
+node_modules/
+.envcore
+.wwebjs_auth/
+node_modules/
+.env
